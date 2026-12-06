@@ -356,3 +356,14 @@ footer{background:#071a35;color:#dce4ee;padding:38px 0}.foot{display:flex;justif
  .reference-doctor-photo .doctor-photo-halo{height:92%;width:94%}
  .reference-credentials{order:3;width:100%;max-width:520px;margin:0 auto;padding:18px 0 26px}
 }
+
+
+/* Scroll reveal timing: subtle stagger for grouped content */
+.reveal {
+  transition-delay: var(--reveal-delay, 0ms);
+}
+@media (prefers-reduced-motion: reduce) {
+  .reveal {
+    transition-delay: 0ms;
+  }
+}
