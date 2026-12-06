@@ -41,17 +41,21 @@ document.querySelectorAll(".specialty-tabs").forEach(tablist => {
 });
 
 
-/* Scroll reveal and deep links for the specialisation panels */
-const revealItems = document.querySelectorAll(".reveal");
+/* Scroll reveal: fade in as content enters view and fade out as it leaves */
+const revealItems = document.querySelectorAll(
+  "main > section, .reference-specialty-card, .specialty-card, .tile, .timeline article, .contact-card, .form-card, .location-card, .reference-location-inner"
+);
+revealItems.forEach((item, index) => {
+  item.classList.add("reveal");
+  item.style.setProperty("--reveal-delay", `${(index % 4) * 85}ms`);
+});
+
 if ("IntersectionObserver" in window) {
   const revealObserver = new IntersectionObserver(entries => {
     entries.forEach(entry => {
-      if (entry.isIntersecting) {
-        entry.target.classList.add("is-visible");
-        revealObserver.unobserve(entry.target);
-      }
+      entry.target.classList.toggle("is-visible", entry.isIntersecting);
     });
-  }, { threshold: 0.12 });
+  }, { threshold: 0.08, rootMargin: "0px 0px -4% 0px" });
   revealItems.forEach(item => revealObserver.observe(item));
 } else {
   revealItems.forEach(item => item.classList.add("is-visible"));
