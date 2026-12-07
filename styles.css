@@ -142,9 +142,10 @@ footer{background:#071a35;color:#dce4ee;padding:38px 0}.foot{display:flex;justif
 .location-card h2{font-family:Georgia,serif;color:var(--navy);font-weight:500;font-size:27px;margin:8px 0}
 .location-card p{max-width:650px;color:#566274;margin:0 0 13px}
 .location-action{min-width:230px;display:flex;flex-direction:column;align-items:flex-start;gap:10px}.location-action p{font-size:12px;margin:0}.location-phone{font-weight:750;color:var(--navy);font-size:14px}
-.reveal{opacity:0;transform:translateY(22px);transition:opacity .7s ease,transform .7s ease}
-.reveal.is-visible{opacity:1;transform:translateY(0)}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.reveal{opacity:1;transform:none;transition:none}.specialty-card,.specialty-image img,.learn-link span{transition:none}}
+/* Reveal effects are progressive enhancement: content stays visible if JS fails */
+.js-reveal .reveal{opacity:0;transform:translateY(22px);transition:opacity .7s ease,transform .7s ease}
+.js-reveal .reveal.is-visible{opacity:1;transform:translateY(0)}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.js-reveal .reveal{opacity:1;transform:none;transition:none}.specialty-card,.specialty-image img,.learn-link span{transition:none}}
 @media(max-width:900px){.home-hero-grid{grid-template-columns:1fr .8fr;gap:20px}.home-portrait-wrap{min-height:410px}.home-portrait{height:410px}.trust-grid{grid-template-columns:repeat(2,1fr);gap:8px}.trust-grid>div:nth-child(2){border-right:0}.specialty-cards{gap:12px}.specialty-card-copy{padding:17px}.specialty-card h3{font-size:21px}.home-about-grid{gap:28px}}
 @media(max-width:700px){.top-contact-inner{justify-content:center!important}.top-address{display:none}.home-hero{padding:38px 0 22px}.home-hero-grid{grid-template-columns:1fr;gap:10px}.home-hero-copy{padding-bottom:0}.home-hero h1{font-size:43px}.home-portrait-wrap{min-height:360px;max-width:440px;width:100%;margin:0 auto}.home-portrait{height:360px;width:85%}.portrait-label{right:0;bottom:14px}.hero-credentials{margin-top:22px}.trust-grid{grid-template-columns:1fr 1fr;padding:12px 0}.trust-grid>div{padding:8px;border:0}.specialty-cards{grid-template-columns:1fr}.specialty-card{display:grid;grid-template-columns:38% 62%;min-height:185px}.specialty-image{height:100%;min-height:185px}.specialty-card-copy{padding:15px}.specialty-card h3{font-size:20px}.specialty-card p{font-size:12px;margin-bottom:12px}.home-about{padding:48px 0}.home-about-grid{grid-template-columns:1fr;gap:24px}.home-about-facts{padding:18px}.location-card{padding:23px;flex-direction:column;align-items:flex-start;gap:20px}.location-action{min-width:0}.home-specialties{padding:48px 0}}
 
