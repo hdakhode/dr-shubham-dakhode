@@ -41,14 +41,18 @@ document.querySelectorAll(".specialty-tabs").forEach(tablist => {
 });
 
 
-/* Scroll reveal: fade in as content enters view and fade out as it leaves */
+/* Scroll reveal: progressive enhancement, including all pre-marked reveal elements */
 const revealItems = document.querySelectorAll(
-  "main > section, .reference-specialty-card, .specialty-card, .tile, .timeline article, .contact-card, .form-card, .location-card, .reference-location-inner"
+  ".reveal, main > section, .reference-specialty-card, .specialty-card, .tile, .timeline article, .contact-card, .form-card, .location-card, .reference-location-inner"
 );
 revealItems.forEach((item, index) => {
   item.classList.add("reveal");
   item.style.setProperty("--reveal-delay", `${(index % 4) * 85}ms`);
 });
+
+/* Only hide reveal elements after this script has successfully started.
+   If JavaScript is unavailable, the page remains fully readable. */
+document.documentElement.classList.add("js-reveal");
 
 if ("IntersectionObserver" in window) {
   const revealObserver = new IntersectionObserver(entries => {
