@@ -501,3 +501,10 @@ footer{background:#071a35;color:#dce4ee;padding:38px 0}.foot{display:flex;justif
 .contact-card .phone-contact-row>a:first-child{display:inline-block;line-height:1.35}
 .contact-card .phone-contact-row .whatsapp-icon-cta{display:inline-flex;align-items:center;justify-content:center;flex:0 0 34px;width:34px;height:34px;margin:0;padding:0;border:1px solid rgba(255,255,255,.75);border-radius:50%;line-height:1;text-decoration:none;vertical-align:middle}
 .contact-card .phone-contact-row .whatsapp-icon-cta svg{display:block;width:20px;height:20px}
+
+
+/* New doctor portrait: refined gold frame, retaining the existing navy and gold theme */
+.reference-doctor-photo{border:2px solid var(--gold);border-radius:26px;overflow:hidden;background:#f7f8fa;box-shadow:0 14px 38px rgba(11,35,70,.10);}
+.reference-doctor-photo img{width:100%;height:100%;max-width:none;min-height:365px;object-fit:cover!important;object-position:center 24%;border-radius:24px;mix-blend-mode:normal;mask-image:none;-webkit-mask-image:none;filter:none;}
+.split img{border:2px solid var(--gold);border-radius:22px;object-fit:cover;object-position:center 22%;box-shadow:0 12px 32px rgba(11,35,70,.10);}
+@media(max-width:760px){.reference-doctor-photo{border-radius:22px;}.reference-doctor-photo img{min-height:280px;height:100%;border-radius:20px;object-position:center 22%;}.split img{border-radius:18px;}}
