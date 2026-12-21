@@ -514,3 +514,12 @@ footer{background:#071a35;color:#dce4ee;padding:38px 0}.foot{display:flex;justif
 .reference-doctor-photo{border:3px solid #c6a15b!important;border-radius:24px!important;overflow:hidden!important;background:#fff!important;box-shadow:0 12px 30px rgba(11,35,70,.16)!important;}
 .reference-doctor-photo img{border:0!important;border-radius:20px!important;object-fit:cover!important;mix-blend-mode:normal!important;mask-image:none!important;-webkit-mask-image:none!important;filter:none!important;}
 .split img{border:3px solid #c6a15b!important;border-radius:22px!important;background:#fff!important;box-shadow:0 12px 30px rgba(11,35,70,.16)!important;object-fit:cover!important;}
+
+
+/* Homepage-only correction: restore the original arched portrait and tighten the hero columns */
+.template-home .reference-hero-grid{grid-template-columns:minmax(0,1.08fr) minmax(285px,.88fr) minmax(250px,.82fr)!important;column-gap:12px!important;}
+.template-home .reference-doctor-photo{border:3px solid #c6a15b!important;border-radius:48% 48% 8px 8px!important;overflow:hidden!important;min-width:0;}
+.template-home .reference-doctor-photo img{width:100%!important;height:100%!important;min-height:0!important;max-width:390px!important;object-fit:cover!important;object-position:center 12%!important;border:0!important;border-radius:0!important;mix-blend-mode:normal!important;mask-image:none!important;-webkit-mask-image:none!important;filter:none!important;}
+.template-home .reference-credentials{padding-left:0!important;}
+@media(max-width:1050px) and (min-width:761px){.template-home .reference-hero-grid{grid-template-columns:minmax(0,1fr) minmax(250px,.85fr) minmax(225px,.8fr)!important;column-gap:10px!important;}}
+@media(max-width:760px){.template-home .reference-hero-grid{display:flex!important;flex-direction:column!important;gap:0!important;}.template-home .reference-doctor-photo{border-radius:180px 180px 8px 8px!important;}}
