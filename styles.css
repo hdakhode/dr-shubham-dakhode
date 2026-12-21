@@ -505,3 +505,7 @@ footer{background:#071a35;color:#dce4ee;padding:38px 0}.foot{display:flex;justif
 
 
 
+
+
+/* Preserve the approved About-page portrait appearance */
+.split img{border:3px solid #c6a15b!important;border-radius:22px!important;background:#fff!important;box-shadow:0 12px 30px rgba(11,35,70,.16)!important;object-fit:cover!important;}
